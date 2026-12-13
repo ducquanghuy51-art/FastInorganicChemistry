@@ -1,0 +1,8 @@
+{
+  "name": "FastInorganicChemistry & JSAtlas",
+  "description": "Pure functional TypeScript computation and SceneIR visualization library for Inorganic Chemistry paired with the interactive JSAtlas API explorer and MWE verification console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
